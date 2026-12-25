@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/desk-hero.svg?v=0ec33d61" alt="Allan Indrajith's Pixel Studio" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/desk-hero.svg?v=24359b39" alt="Allan Indrajith's Pixel Studio" width="100%" /></a>
 </p>
 
 <sub>The window shows the weather in Lithuania right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/about.svg?v=29763969" alt="About Allan Indrajith" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/about.svg?v=028c0140" alt="About Allan Indrajith" width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/stats-hud.svg?v=1bb88434" alt="GitHub Stats" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/stats-hud.svg?v=bff98234" alt="GitHub Stats" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -32,5 +32,5 @@
 <!-- PIXEL_STUDIO_PROJECTS:END -->
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/activity.svg?v=3b3cb796" alt="Contribution Activity" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/activity.svg?v=810cc4b8" alt="Contribution Activity" width="100%" /></a>
 </p>

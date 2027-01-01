@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/desk-hero.svg?v=39ebd071" alt="Allan Indrajith's Pixel Studio" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/desk-hero.svg?v=688e3577" alt="Allan Indrajith's Pixel Studio" width="100%" /></a>
 </p>
 
 <sub>The window shows the weather in Lithuania right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/about.svg?v=e767a25c" alt="About Allan Indrajith" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/about.svg?v=c9636d50" alt="About Allan Indrajith" width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/stats-hud.svg?v=4be37236" alt="GitHub Stats" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/stats-hud.svg?v=e2c010b1" alt="GitHub Stats" width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/tech-stack.svg?v=204cb4fd" alt="Tech Stack" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/tech-stack.svg?v=fe3e0638" alt="Tech Stack" width="100%" /></a>
 </p>
 
 <p align="left">
@@ -32,5 +32,5 @@
 <!-- PIXEL_STUDIO_PROJECTS:END -->
 
 <p align="center">
-  <a href="#-"><img src="./assets/pixel-studio/activity.svg?v=ee26838b" alt="Contribution Activity" width="100%" /></a>
+  <a href="#-"><img src="./assets/pixel-studio/activity.svg?v=8c5bbd41" alt="Contribution Activity" width="100%" /></a>
 </p>
